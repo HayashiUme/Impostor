@@ -20,7 +20,7 @@ namespace Impostor.Api.Localization
             [Language.German] = CultureInfo.GetCultureInfo("de"),
             [Language.Italian] = CultureInfo.GetCultureInfo("it"),
             [Language.Japanese] = CultureInfo.GetCultureInfo("ja"),
-            [Language.Spanish] = CultureInfo.GetCultureInfo("es-ES"),
+            [Language.Spanish] = CultureInfo.GetCultureInfo("es"),
             [Language.SChinese] = CultureInfo.GetCultureInfo("zh-Hans"),
             [Language.TChinese] = CultureInfo.GetCultureInfo("zh-Hant"),
             [Language.Irish] = CultureInfo.GetCultureInfo("ga"),
